@@ -69,7 +69,7 @@ $$
           media="(prefers-color-scheme: light)"
           srcset="https://github-readme-activity-graph.vercel.app/graph?username=flowbaby&theme=xcode&bg_color=FF000000&color=000000&hide_border=true"
         />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=flowbaby&theme=github_dark" alt="flowbaby 的 GitHub 统计" />
+<img src="https://ghchart.rshah.org/flowbaby" alt="flowbaby 的 GitHub 贡献图" />
       </picture>
     </td>
   </tr>
